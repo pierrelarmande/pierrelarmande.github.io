@@ -4,10 +4,6 @@ title: "Positions"
 permalink: /positions.html
 ---
 
-Internship 2025:
-
-[Predicting Gene-Phenotype Associations with a Knowledge Graph-based Approach](/positions/gene-prio-2025.html)
-
 Internship 2023:
 
 Graph-based label propagation methods for gene function prediction
