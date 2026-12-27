@@ -46,6 +46,8 @@ My main research interests are Data integration, Semantic Web, plant-ontologies,
 
 - [**DIG-AI**](https://anr-dig-ai.github.io/content/)**:** Deciphering plant genotype-phenotype Interactions using Knowledge Graphs and AI (**ANR Funded 2023 - 2026**)
 - PEPR BreIF Biological Ressources Information Facility (2023 - 2028)
+- PEPR AgroDIV (PEPR Agroécologie et Numérique)
+- ANR SorDrought project on sorghum drought tolerance
 - The [OryzaGP](https://github.com/pierrelarmande/OryzaGP) : A dataset for Named Entity Recognition for rice genes.
 - The [**AgroLD**](http://www.agrold.org) **project** is a knowledge system that exploits the Semantic Web technology and some of the relevant standard domain ontologies, to integrate information on plant species and in this way facilitating the formulation of new scientific hypotheses. The objective of this effort is to provide the community with a platform for domain specific knowledge, capable of answering complex biological questions.
 - [**PyRice**](https://github.com/SouthGreenPlatform/PyRice) a Python package  API developed to access numerous rice supported databases and produce consistent outputs.
@@ -54,7 +56,6 @@ My main research interests are Data integration, Semantic Web, plant-ontologies,
 
 ## Past projects
 
-- **BIOeSAI** (Biological electonic System Assistant Index) is an IRD SPIRALE funded project to developed a data integration tool in the context of studies of genetic and phenotypic diversity in Asian and African rice (*Oryza sativa* and *Oryza glaberrima*). Overview of the project here and prototype [here](http://vmbioesai-dev.ird.fr:8080/Syspherice/).
 - [**BioSemantic**](http://www.southgreen.fr/content/biosemantic-tool) is a framework developed to automate the integration of biological databases. Data are distributed across many different biological databases, in constant evolution, dispersed across different laboratories, with different data models.
     - [**OryGenesDB**](http://www.southgreen.fr/content/orygenes-database) is a database developed for rice reverse genetics. OryGenesDB contains FSTs (flanking sequence tags) of various mutagens and functional genomics data collected from both international insertion collections and the literature.
     - [**Oryza Tag Line**](http://www.southgreen.fr/content/oryza-tag-line-database) consists in a searchable database integrating phenotypic data resulting from the evaluation of the Génoplante rice insertion line library.
