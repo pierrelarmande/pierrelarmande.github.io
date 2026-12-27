@@ -9,3 +9,12 @@ Local preview:
 
     bundle install
     bundle exec jekyll serve
+
+## Publications
+
+`publications.md` is generated from HAL: do not edit it by hand. A GitHub
+Actions workflow runs `scripts/update_publications.py` every Monday (or from
+the Actions tab) and opens a pull request when the list changes. References
+missing from HAL go in `scripts/manual_publications.json`.
+
+Run the tests with `python3 -m unittest discover -s tests`.

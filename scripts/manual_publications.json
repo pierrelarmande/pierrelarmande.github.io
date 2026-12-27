@@ -1,0 +1,46 @@
+[
+  {
+    "year": 2025,
+    "citation": "Ahmad JM, Liu Y, Kim JD, Yao X, Larmande P, Xia J.  **A curation system of rice trait ontology with reliable interoperation by LLM and PubAnnotation.**  Genomics Inform.  2025;23(1):24.  [http://www.doi.org/10.1186/s44342-025-00058-z](http://www.doi.org/10.1186/s44342-025-00058-z)"
+  },
+  {
+    "year": 2024,
+    "citation": "Shrestha AMS, Gonzales MEM, Ong PCL, **Larmande P,** Lee HS, Jeung JU, Kohli A, Chebotarov D, Mauleon RP, Lee JS, McNally KL. **RicePilaf: a post-GWAS/QTL dashboard to integrate pangenomic, coexpression, regulatory, epigenomic, ontology, pathway, and text-mining information to provide functional insights into rice QTLs and GWAS loci.** Gigascience. 2024 Jan 2;13:giae013. doi: [10.1093/gigascience/giae013](https://doi.org/10.1093/gigascience/giae013)."
+  },
+  {
+    "year": 2022,
+    "citation": "**P Larmande,** K Todorov. **Revealing Genotype–Phenotype Interactions: The AgroLD Experience and Challenges**. Springer.  Integrative Bioinformatics: History and Future, 321-342"
+  },
+  {
+    "year": 2019,
+    "citation": "Venice Margarette J Juanillas, Alexis Dereeper, Nicolas Beaume, Gaetan Droc,  .... ***Pierre Larmande***, Tobias Kretzschmar, Ramil P Mauleon. ***Rice Galaxy: an open resource for plant science.*** *GigaScience*, Volume 8, Issue 5, May 2019, giz028, [https://doi.org/10.1093/gigascience/giz028](https://doi.org/10.1093/gigascience/giz028) Impact Factor: 7.31"
+  },
+  {
+    "year": 2019,
+    "citation": "Yaw Nti-Addae, Dave Matthews, Victor Jun Ulat, Raza Syed, Guilhem Sempere, Adrien Petel, Jon Renner, ***Pierre Larmande***, Valentin Guignon, Elizabeth Jones, Kelly Robbins. ***Benchmarking Database Systems for Genomic Selection Implementation.*** Database, 2019 doi: [https://doi.org/10.1093/database/baz096](https://doi.org/10.1093/database/baz096) and preprint [https://doi.org/10.1101/519017](https://doi.org/10.1101/519017) Impact Factor: 3.978"
+  },
+  {
+    "year": 2018,
+    "citation": "Huy Do, Khoat Than,  ***Pierre Larmande.*** ***Evaluating Named-Entity Recognition approaches in plant molecular biology****.* 219-225; **Multi-disciplinary Trends in Artificial Intelligence - 12th International Conference, MIWAI 2018, Hanoi, Vietnam, November 18-20, 2018, Proceedings.** [Lecture Notes in Computer Science](https://dblp.uni-trier.de/db/journals/lncs.html) 11248, Springer 2018, ISBN 978-3-030-03013-1  [https://doi.org/10.1101/360966](https://doi.org/10.1101/360966)"
+  },
+  {
+    "year": 2018,
+    "citation": "Jonquet C, Toulet A, Arnaud E, Aubin E, Dzalé-Yeumo E, Emonet V, Graybeal J, Laporte M-A, Musen M, Pesce V, Larmande P. ***AgroPortal: an ontology repository for agronomy.*** Comput. Electron. Agric. 2018; 144:126–143 Impact Factor: 2.201"
+  },
+  {
+    "year": 2013,
+    "citation": "Al-Tam, F., Adam, H., Dos Anjos, A., Lorieux, M., Larmande, P., Ghesquière, A., Jouannic, S., and H-R Shahbazkia, ***P-TRAP: a Panicle Traits Phenotyping Tool.***2013, BMC Plant Biology, 13:122-136**.** Impact Factor: 3.631"
+  },
+  {
+    "year": 2004,
+    "citation": "Sallaud C., Gay C., Larmande P., Bès M., Piffanelli P., Piégu B., Droc G., Regad F., Bourgeois E., Meynard D., Périn C., Sabau X., Ghesquière A., Delseny M., Glaszmann J.C., Guiderdoni, E. (2004) *High throughput T-DNA insertion mutagenesis in rice : A first step towards in silico reverse genetics.* Plant J. 2004 Aug; 39(3):450-64 Impact Factor: 5.468"
+  },
+  {
+    "year": 2004,
+    "citation": "Pugh T., Fouet O., Risterucci A.M., Brottier P., Abouladze M., Deletrez C., Courtois B., Clement D., Larmande P., N'Goran J.A., Lanaud C., *A new cacao linkage map based on codominant markers: development and integration of 201 new microsatellite markers.* Theor Appl Genet. 2004. 108(6):1151-61. 2004.  Impact Factor; 3.900"
+  },
+  {
+    "year": 2003,
+    "citation": "Sallaud C., Meynard D., van Boxtel J., Gay C., Bes M., Brizard J.P., Larmande P., Ortega D., Raynal M., Portefaix M., Ouwerkerk P.B., Rueb S., Delseny M., Guiderdoni E.,  *Highly efficient production and characterization of T-DNA plants for rice (Oryza sativa L.) functional genomics.* Theor Appl Genet, 2003; 106 :1396-1408.  Impact Factor; 3.900"
+  }
+]

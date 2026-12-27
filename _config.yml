@@ -19,5 +19,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - scripts
+  - tests
 # Load theme scripts from unpkg instead of the default bootcdn
 sources: unpkg
