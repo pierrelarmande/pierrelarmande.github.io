@@ -1,0 +1,21 @@
+title: Pierre Larmande
+description: Knowledge management for Plant Biology
+url: https://pierrelarmande.github.io
+lang: en
+timezone: Europe/Paris
+remote_theme: kitian616/jekyll-TeXt-theme@v2.2.6
+plugins:
+  - jekyll-remote-theme
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-paginate
+author:
+  name: Pierre Larmande
+  github: pierrelarmande
+  twitter: larmande
+exclude:
+  - README.md
+  - THEME_LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
