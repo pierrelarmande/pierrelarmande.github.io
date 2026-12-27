@@ -20,7 +20,7 @@ pierre (dot) larmande (at) ird (dot) fr
 
 [Pubmed](https://www.ncbi.nlm.nih.gov/pubmed/?term=Pierre+Larmande%5BAuthor%5D) - [DBLP](https://dblp.uni-trier.de/pers/hd/l/Larmande:Pierre) - [Research Gate profile](https://www.researchgate.net/profile/Pierre_Larmande) - [LinkedIn profile](https://fr.linkedin.com/in/pierre-larmande-5110b91a) - [Google Scholar](https://scholar.google.fr/citations?user=BjYnqe8AAAAJ&hl=fr&oi=ao) - [ORCID](http://orcid.org/0000-0002-2923-9790) - [Twitter](https://twitter.com/larmande) - [GitHub](https://github.com/pierrelarmande) - [CV-HAL](https://cv.hal.science/pierre-larmande)
 
-I am research scientist at IRD.  I led the [data integration group](http://www.ibc-montpellier.fr/wp/wp5) at the Institute of Computational Biology part of the [LIRMM](http://www.lirmm.fr/lirmm_eng), in 2013-2017. I am also staff member of the [South Green Platform](http://www.southgreen.fr/). Formerly, i was head of the [**ICT Lab**](http://ictlab.usth.edu.vn/)  **2017-2020 (Vietnam)**
+I am research scientist at IRD. 
 
 My main research interests are Data integration, Semantic Web, plant-ontologies, semantic data linking, Knowledge management and Big Data for plant genomics.
 
@@ -50,12 +50,12 @@ My main research interests are Data integration, Semantic Web, plant-ontologies,
 - ANR SorDrought project on sorghum drought tolerance
 - The [OryzaGP](https://github.com/pierrelarmande/OryzaGP) : A dataset for Named Entity Recognition for rice genes.
 - The [**AgroLD**](http://www.agrold.org) **project** is a knowledge system that exploits the Semantic Web technology and some of the relevant standard domain ontologies, to integrate information on plant species and in this way facilitating the formulation of new scientific hypotheses. The objective of this effort is to provide the community with a platform for domain specific knowledge, capable of answering complex biological questions.
+
+
+## Past projects
 - [**PyRice**](https://github.com/SouthGreenPlatform/PyRice) a Python package  API developed to access numerous rice supported databases and produce consistent outputs.
 - The [**AgroPortal project**](http://agroportal.lirmm.fr/) aims at developing a reference ontology repository for the agronomic domain. By reusing the NCBO BioPortal technology, we will offer an ontology portal which features ontology hosting, search, versioning, visualization, comment, but we will also offer services for semantically annotating data with the ontologies, as well as storing and exploiting ontology alignments and data annotations.
 - [**Gigwa**](http://www.southgreen.fr/content/gigwa) ( Genotype Investigator for Genome Wide Analyses) is a web application developed to manage genomic and genotyping data from NGS analysis. Gigwa uses of MongoDB for data storage and also provides a user-friendly web interface making such processing accessible to users with little computer expertise.
-
-## Past projects
-
 - [**BioSemantic**](http://www.southgreen.fr/content/biosemantic-tool) is a framework developed to automate the integration of biological databases. Data are distributed across many different biological databases, in constant evolution, dispersed across different laboratories, with different data models.
     - [**OryGenesDB**](http://www.southgreen.fr/content/orygenes-database) is a database developed for rice reverse genetics. OryGenesDB contains FSTs (flanking sequence tags) of various mutagens and functional genomics data collected from both international insertion collections and the literature.
     - [**Oryza Tag Line**](http://www.southgreen.fr/content/oryza-tag-line-database) consists in a searchable database integrating phenotypic data resulting from the evaluation of the Génoplante rice insertion line library.
