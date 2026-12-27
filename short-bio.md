@@ -4,7 +4,7 @@ title: "Short Bio"
 permalink: /short-bio.html
 ---
 
-Dr. Pierre Larmande is a Research Director (DR) at the [Institut de Recherche pour le Développement (IRD)](https://www.ird.fr/). He is based in Montpellier, France, in the CERES team (Cereal Root Systems) of DIADE unit. He is also an associated researcher at [LIRMM](https://www.lirmm.fr/) in the [ADVANCE](https://www.lirmm.fr/equipes/ADVANSE/) team. His research lies at the crossroads of bioinformatics, knowledge graphs and artificial intelligence. His goal is to decipher gene function and regulation in cereals such as rice, sorghum and millets.
+Dr. Pierre Larmande is a Research Director (DR) at the [Institut de Recherche pour le Développement (IRD)](https://www.ird.fr/). He is based in Montpellier, France, in the CERES team (Cereal Root Systems) of DIADE unit. He is also an associated researcher at [LIRMM](https://www.lirmm.fr/) in the [ADVANSE](https://www.lirmm.fr/equipes/ADVANSE/) team. His research lies at the crossroads of bioinformatics, knowledge graphs and artificial intelligence. His goal is to decipher gene function and regulation in cereals such as rice, sorghum and millets.
 
 His work follows three complementary axes. First, he combines knowledge graphs and AI (graph embeddings, link prediction) to prioritize candidate genes for agronomic traits. Second, he benchmarks genomic language models to predict cis-regulatory elements and gene regulatory networks in plant genomes. Third, he develops graph neural networks for protein function prediction, integrating sequences, interaction networks and ontologies. He also develops NLP and named-entity recognition methods to extract knowledge from the scientific literature.
 
